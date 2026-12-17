@@ -2,8 +2,7 @@ cask "espressoflow-pro" do
   version "3.1.43"
   sha256 :no_check
 
-  url "https://espresso-downloads.will-836.workers.dev/espressoflowprodownloads/espressoFlowPro-latest-arm64.dmg",
-      verified: "espresso-downloads.will-836.workers.dev/"
+  url "https://espresso-downloads.will-836.workers.dev/espressoflowprodownloads/espressoFlowPro-latest-arm64.dmg"
   name "espressoFlow Pro"
   desc "Display manager for espresso and DDC/CI monitors"
   homepage "https://uk.espres.so/downloads"
